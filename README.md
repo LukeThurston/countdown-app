@@ -26,4 +26,6 @@ If Countdown recovers from a storage error, it can keep a copy of the old data o
 
 ## Contact
 
-To ask a privacy question or request help deleting data, use the support contact listed on the App Store product page.
+For privacy questions or help deleting data, see [Countdown Support](SUPPORT.md). Avoid sharing personal details in a public issue.
+
+© 2026 Luke Thurston
